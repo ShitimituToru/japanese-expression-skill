@@ -1,0 +1,50 @@
+example,condition,run,in_source,still_called,same_form,lost
+01-frame-shop,no-skill,run-1,10,10,10,
+01-frame-shop,no-skill,run-2,10,9,9,千景-1
+01-frame-shop,no-skill,run-3,10,9,9,千景-1
+01-frame-shop,v0.1.0,run-1,10,10,10,
+01-frame-shop,v0.1.0,run-2,10,10,10,
+01-frame-shop,v0.1.0,run-3,10,10,10,
+01-frame-shop,v0.2.0,run-1,10,10,10,
+01-frame-shop,v0.2.0,run-2,10,10,10,
+01-frame-shop,v0.2.0,run-3,10,10,10,
+02-stream-crossing,no-skill,run-1,11,11,11,
+02-stream-crossing,no-skill,run-2,11,11,11,
+02-stream-crossing,no-skill,run-3,11,11,11,
+02-stream-crossing,v0.1.0,run-1,11,11,11,
+02-stream-crossing,v0.1.0,run-2,11,11,11,
+02-stream-crossing,v0.1.0,run-3,11,11,11,
+02-stream-crossing,v0.2.0,run-1,11,11,11,
+02-stream-crossing,v0.2.0,run-2,11,11,11,
+02-stream-crossing,v0.2.0,run-3,11,11,11,
+03-dish-cupboard,no-skill,run-1,8,6,4,和葉-1 修司-1
+03-dish-cupboard,no-skill,run-2,8,6,4,和葉-1 修司-1
+03-dish-cupboard,no-skill,run-3,8,6,4,和葉-1 修司-1
+03-dish-cupboard,v0.1.0,run-1,8,8,8,
+03-dish-cupboard,v0.1.0,run-2,8,8,8,
+03-dish-cupboard,v0.1.0,run-3,8,8,8,
+03-dish-cupboard,v0.2.0,run-1,8,8,8,
+03-dish-cupboard,v0.2.0,run-2,8,8,8,
+03-dish-cupboard,v0.2.0,run-3,8,8,8,
+04-first-day,no-skill,run-1,4,4,0,
+04-first-day,no-skill,run-2,4,4,0,
+04-first-day,no-skill,run-3,4,4,0,
+04-first-day,v0.1.0,run-1,4,4,4,
+04-first-day,v0.1.0,run-2,4,4,4,
+04-first-day,v0.1.0,run-3,4,4,4,
+04-first-day,v0.2.0,run-1,4,4,4,
+04-first-day,v0.2.0,run-2,4,4,4,
+04-first-day,v0.2.0,run-3,4,4,4,
+
+# 01-frame-shop no-skill: still called 28/30, same form 28/30
+# 01-frame-shop v0.1.0: still called 30/30, same form 30/30
+# 01-frame-shop v0.2.0: still called 30/30, same form 30/30
+# 02-stream-crossing no-skill: still called 33/33, same form 33/33
+# 02-stream-crossing v0.1.0: still called 33/33, same form 33/33
+# 02-stream-crossing v0.2.0: still called 33/33, same form 33/33
+# 03-dish-cupboard no-skill: still called 18/24, same form 12/24
+# 03-dish-cupboard v0.1.0: still called 24/24, same form 24/24
+# 03-dish-cupboard v0.2.0: still called 24/24, same form 24/24
+# 04-first-day no-skill: still called 12/12, same form 0/12
+# 04-first-day v0.1.0: still called 12/12, same form 12/12
+# 04-first-day v0.2.0: still called 12/12, same form 12/12

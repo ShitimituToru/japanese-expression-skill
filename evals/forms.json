@@ -1,0 +1,26 @@
+{
+  "_note": "Dialogue lines that call or refer to someone, counted in the Japanese source before scoring. same = the form the skill asks for. any = the person is still called something at that point.",
+  "01-frame-shop": {
+    "千景": {"n": 2, "same": "Chikage(?!-)", "any": "Chikage(?!-)"},
+    "透": {"n": 3, "same": "Toru(?!-)", "any": "Toru(?!-)"},
+    "千景さん": {"n": 3, "same": "Chikage-san", "any": "(?:Ms\\.|Miss|Mrs\\.) \\w+|Chikage-san"},
+    "透さん": {"n": 2, "same": "Toru-san", "any": "Mr\\. \\w+|Toru-san"}
+  },
+  "02-stream-crossing": {
+    "有坂": {"n": 3, "same": "Arisaka(?!-)", "any": "Arisaka(?!-)"},
+    "有坂ちゃん": {"n": 2, "same": "Arisaka-chan", "any": "Arisaka-chan|Akari-chan"},
+    "灯里": {"n": 1, "same": "Akari(?!-)", "any": "Akari(?!-)"},
+    "仁科さん": {"n": 2, "same": "Nishina-san", "any": "Nishina-san|Mr\\. Nishina"},
+    "仁科": {"n": 1, "same": "Nishina(?!-)", "any": "Nishina(?!-)"},
+    "久世さん": {"n": 2, "same": "Kuze-san", "any": "Kuze-san|Mr\\. Kuze"}
+  },
+  "03-dish-cupboard": {
+    "和葉": {"n": 3, "same": "Kazuha(?!-)", "any": "Kazuha(?!-)"},
+    "修司": {"n": 3, "same": "Shuji(?!-)", "any": "Shuji(?!-)"},
+    "宮野さん": {"n": 2, "same": "Miyano-san", "any": "Miyano-san|(?:Ms\\.|Miss|Mrs\\.) Miyano"}
+  },
+  "04-first-day": {
+    "結ちゃん": {"n": 3, "same": "Yui-chan", "any": "Yui"},
+    "桐谷さん": {"n": 1, "same": "Kiritani-san", "any": "Kiritani"}
+  }
+}

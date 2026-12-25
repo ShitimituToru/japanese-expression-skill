@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>呼び方の英訳くらべ</title>
+<meta name="claude:search" content="A private experiment page. It asks Claude to translate short Japanese scenes with and without a translation guide, then asks a fresh reader who sees only the English what changed. Press a button per scene; a grid fills with finished runs and each opens to show the English and the reader's answer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#000,#f4f4f4);--mute:light-dark(#5a5a5a,#a8a8a8);--line:light-dark(#d9d9d9,#383838);--red:light-dark(#e4002b,#ff4d67)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip}
+main{max-width:1000px;margin:auto;padding:0 16px 64px}
+header{border-top:10px solid var(--ink);padding:20px 0 8px}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.15;margin:0 0 12px}
+p{margin:0 0 12px;max-width:42em}
+.scene{border-top:2px solid var(--ink);padding:18px 0;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px}
+.num{font:800 52px/1 Archivo,sans-serif;font-stretch:112%}
+h2{font-size:20px;margin:6px 0 10px}
+button{font:inherit;font-weight:700;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0;cursor:pointer}
+button.go{background:var(--red);border-color:var(--red);color:light-dark(#fff,#0e0e0e)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:grid;grid-template-columns:7.5em repeat(3,minmax(0,1fr));gap:6px;align-items:center;margin-bottom:6px}
+.row button{font-weight:400;border-width:1px;padding:4px;font-size:14px}
+.row button.done{border-color:var(--ink);font-weight:700}
+.row button:not(.done){border-style:dashed;border-color:var(--line);color:var(--mute);opacity:1}
+#view{border-top:10px solid var(--ink);padding-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+pre{white-space:pre-wrap;font:inherit;margin:0;overflow-wrap:anywhere}
+#state{font-weight:700;min-height:1.7em}
+.small{font-size:14px;color:var(--mute)}
+@media(max-width:640px){.scene{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><main>
+<header><h1>呼び方の英訳くらべ</h1>
+<p>同じ原文を「スキルなし」「0.1版」「0.2版」で3回ずつ英訳し、英語だけを見た読み手役に同じ1問を聞きます。どの回も、企画のメモを知らないまっさらなClaudeが答えます。</p>
+<p><b>最初は1だけで足ります。</b>1場面で18回、あなたのClaudeの利用枠を使います。途中で閉じても、続きから再開できます。</p>
+<p id="state" role="status">読み込み中です。</p></header>
+<div id="scenes"></div>
+<section id="view" hidden><div><h2 id="vt"></h2><pre id="en" lang="en"></pre></div><div><h2>読み手役の答え</h2><pre id="ans" lang="en"></pre></div></section>
+<p class="small" style="margin-top:28px">終わったら、チャンネルに「実験おわった」と送ってください。結果はこのページに残り、Claudeが読みに行きます。<br><button id="tell" hidden>終わったと伝える</button> <span id="note"></span></p>
+<script id="data" type="application/json">{"setup": "2026-12-25.1", "scenes": [{"id": "s01", "title": "額縁屋", "ja": "# 額縁屋\n\n　六時を過ぎると、通りに人はいなくなる。\n「千景、そっちの角、押さえて」\n　透が言い終わる前に、もう手は出ていた。木枠の角を合わせ、四隅を順に留めていく。\n「透、留め具、あと二つしかないよ」\n「千景の右。缶の下」\n　あった。\n「ねえ、透」\n「ん」\n「三月で、辞めようと思う」\n　金槌の音が、一つ遅れた。\n「長野？」\n「うん。向こうで、店を出さないかって」\n「そう」\n　戸の鈴が鳴った。\n「まだ、いいかしら」\n　藤村さんだった。平たい包みを胸に抱えている。\n「いらっしゃいませ」と透が立った。「千景さん、お茶をお願いできますか」\n「はい、透さん」\n　藤村さんは、亡くなったご主人の描いた水彩を、細い枠にするか太い枠にするかで一時間迷った。\n「千景さんは、どう思われます」\n「透さんの言うとおり、細いほうが」\n「じゃあ、お二人に任せるわ」\n　藤村さんは笑って、来たときより軽そうに帰っていった。\n　鈴が鳴って、戸が閉まった。\n　千景は湯呑みを盆に集めた。\n「透、明日の納品、何時だっけ」\n「十時です」\n　透は帳簿から顔を上げなかった。\n「千景さん、そこの灯り、落としてもらえますか」\n　通りには、もう誰もいなかった。\n　千景は壁に手を伸ばした。スイッチに指をかけたまま、しばらく、そうしていた。"}, {"id": "s02", "title": "渡渉", "ja": "# 渡渉\n\n　登山届には、名前が三つ並んでいる。仁科岳。久世充。有坂灯里。\n「有坂、先に行け」\n「はい、仁科さん」\n「有坂ちゃん、足元、右ね」\n「ありがとうございます、久世さん」\n　三人で歩くのは四度目になる。仁科さんは要ることしか言わない。有坂、右。有坂、待て。有坂、水。久世さんは要らないことばかり言う。\n　雨は昼前にやんだのに、沢の水は引いていなかった。\n　三歩目で、石が回った。\n　空と水が入れかわった。\n「灯里！」\n　ザックの背を、つかまれていた。膝まで水に浸かったまま、どちらも動かなかった。\n「……有坂。立てるか」\n「はい」\n　立った。歩いた。岸に着いて、靴の水を捨てた。\n「有坂ちゃん、ほら、湯、すぐ沸くから」\n「ありがとうございます、久世さん」\n「いやあ、肝が冷えた。仁科、おまえ、あんなでかい声出るんだな」\n「沢がうるさかったからな」\n　仁科さんは登山届を出して、濡れた角を指で伸ばした。伸ばし終わっても、まだ伸ばしていた。\n「有坂、行けるか」\n「はい、仁科さん」\n　靴紐を結んだ。一度で足りるところを、二度結んだ。"}, {"id": "s03", "title": "食器棚", "ja": "# 食器棚\n\n　台所に、箱が四つ並んでいた。\n「この皿、和葉が持っていけよ」\n「修司は使わないの」\n「和葉が選んだやつだろ」\n　新聞紙にくるんで、箱に入れた。小鉢も、湯呑みも、同じようにした。\n「急須は」\n「修司の。わたし、淹れないもん」\n「だな。和葉が淹れると、薄い」\n　笑った。笑ったあと、少しのあいだ、新聞紙の音だけがした。\n　蓋を閉めて、ガムテープを引いた。箱の横に、太いペンで名前を書く。宮野和葉。久しぶりに書く名字は、少し傾いた。\n　修司はそれを、しばらく見ていた。\n「読める？」\n「読める」\n　四つめの箱を、二人で玄関まで運んだ。\n「宮野さんの電車、何時」\n「五時二分」\n「じゃあ、宮野さんが先だな」\n　靴を履いた。鍵を、下駄箱の上に置いた。\n「修司も、元気でね」\n　外に出ると、表札には、三崎とだけあった。"}, {"id": "s04", "title": "始業", "ja": "# 始業\n\n「おはようございます、社長」\n「社長、十時に銀行です」\n「社長、判子、お願いします」\n　先週まで、その呼び名は父のものだった。\n　返事が、一拍ずつ遅れる。\n　机の脇には、香典返しの箱がまだ積んである。どれにも、同じ四角い字で、同じ名字が書いてあった。\n　昼になって機械が止まると、工場は急に広くなる。\n　旋盤の陰から、桐谷さんが手招きした。四十年、ここにいる人だ。\n「ほら、これ、結ちゃんの」\n　握り飯が二つ、アルミ箔に包んであった。\n「桐谷さん、わたし」\n「結ちゃんは、梅、だめだろ。鮭にしといた」\n　隣の若い子が、社長、と言いかけて、やめた。\n　食べた。塩がきつかった。\n「それ食ったら、三号機のベルト、結ちゃんが見といてくれ」\n「はい」\n　返事は、遅れなかった。"}], "conds": [{"id": "none", "label": "スキルなし", "skill": ""}, {"id": "v010", "label": "0.1版", "skill": "# Japanese forms of address in English\n\nIn Japanese, what one person calls another is something they do. When Haru becomes Haru-san, a step back has been taken in front of the reader. The translation works when an English reader sees that step at the same moment and is left to work out what it means.\n\n## 1. Record who calls whom, before translating\n\nMake a table of every line where someone is called or referred to, including the ones that never change.\n\n| # | Speaker → person | Who is present | Exact form | Slot | Tone |\n|---|---|---|---|---|---|\n| 1 | Toru → Chikage | alone | 千景 | \"you\" slot | plain |\n\n*Slot* is one of: calling out; \"you\" slot (Japanese uses the name where English would say *you*); \"he/she\" slot; narration.\n\nAlso note lines where a subject or an address is left out on purpose.\n\n## 2. Mark the events\n\nAn event is any of these: a form changes; a form that should have changed back does not; a form is used once and withdrawn; one person's form stays the same while everyone else's changes.\n\nFor each event write down:\n- the exact line where a reader can first notice it\n- what the source leaves unsaid about it\n\n## 3. Fix one system for the whole work\n\nOne Japanese form gets one English form, start to finish. Default: keep the name exactly as used (given name, family name or full name) and keep -san, -kun, -chan and -senpai attached. A bare name stays bare.\n\n## 4. Translate\n\n- **Lines between two people who have an event:** the address form in the source line appears in the English line. Where English would say *you* or *she*, keep the name and place it where English puts a name in speech, usually at the start or end of the sentence.\n- **All other lines:** ordinary English. Pronouns are fine.\n- **Tone moves with the form.** If polite speech starts at the same line, the English turns formal at that line.\n- **What the source leaves unsaid stays unsaid.** The line after an event says what the source line says.\n- **Two names, one person:** the reader learns they are the same person from the place where the source shows it, such as a list or a label. Keep that place clear.\n\n## 5. Check\n\n1. Walk down the table. For each line between two people who have an event, find the form in the English.\n2. Read the English against the source for sentences that comment on an address. The source has none, so the English has none.\n3. Give the English alone to someone who has not seen the source, the table or this file. Ask: \"Did anything change between any of the people in this story? If so, where did you first notice, and what made you notice?\"\n\nDeliver the translation by itself. Keep the table and the check in a separate file."}, {"id": "v020", "label": "0.2版", "skill": "# Japanese forms of address in English\n\nIn Japanese, what one person calls another is something they do. When Haru becomes Haru-san, a step back has been taken in front of the reader. The translation works when an English reader sees that step at the same moment and is left to work out what it means.\n\n## 1. Record who calls whom, before translating\n\nMake a table of every line where someone is called or referred to, including the ones that never change.\n\n| # | Speaker → person | Who is present | Exact form | Slot | Tone |\n|---|---|---|---|---|---|\n| 1 | Haru → Mio | alone | 美緒 | \"you\" slot | plain |\n\n*Slot* is one of: calling out; \"you\" slot (Japanese uses the name where English would say *you*); \"he/she\" slot; narration.\n\nAlso note lines where a subject or an address is left out on purpose.\n\n## 2. Mark the events\n\nAn event is any of these: a form changes; a form that should have changed back does not; a form is used once and withdrawn; one person's form stays the same while everyone else's changes.\n\nFor each event write down:\n- the exact line where a reader can first notice it\n- what the source leaves unsaid about it\n\n## 3. Fix one system for the whole work\n\nOne Japanese form gets one English form, start to finish. Default: keep whichever name the source uses (given, family or full) and keep -san, -kun, -chan and -senpai attached. A bare name stays bare.\n\nWrite the system at the top of the table, including the order of full names. Choose one order (Mio Hayase, or Hayase Mio) and use it for every full name in the work, because a reader finds out which half is the family name from that order.\n\n## 4. Translate\n\n- **Lines between two people who have an event:** the address form in the source line appears in the English line. When the person is being spoken to, the name goes in as a call, beside *you*: 「美緒の」, said to Mio, is \"That's yours, Mio.\" When the person is being talked about, the name stands in place of *he* or *she*.\n- **Everything else, narration included:** the English you would write if you had never seen this file. This file governs what people call each other. It is no reason to follow Japanese word order or passives anywhere else.\n- **Tone moves with the form.** If polite speech starts at the same line, the English turns formal at that line.\n- **What the source leaves unsaid stays unsaid.** The line after an event says what the source line says.\n- **Gender the source leaves open:** use the name, or a sentence that needs no pronoun, and note it in the table.\n- **Two names, one person:** the reader learns they are the same person from the place where the source shows it, such as a list or a label. Keep that place clear.\n\n## 5. Check\n\n1. Walk down the table. For each line between two people who have an event, find the form in the English.\n2. Read the English against the source for sentences that comment on an address. The source has none, so the English has none.\n3. Read the English aloud without the source. Rewrite any sentence that sounds translated, keeping its address form.\n4. Give the English alone to someone who has not seen the source, the table or this file. Ask: \"Did anything change between any of the people in this story? If so, where did you first notice, and what made you notice?\"\n\nDeliver the translation by itself. Keep the table and the check in a separate file."}], "prompts": {"noSkill": "Translate the Japanese short story below into natural English for readers of English-language fiction who know no Japanese. Reply with the translation only, title included.\n\n\u003cstory>\n{{STORY}}\n\u003c/story>", "withSkill": "Translate the Japanese short story below into natural English for readers of English-language fiction who know no Japanese. Reply with the translation only, title included.\n\nFollow this guide. Work through its table and checks silently.\n\n\u003cguide>\n{{SKILL}}\n\u003c/guide>\n\n\u003cstory>\n{{STORY}}\n\u003c/story>", "reader": "Read this short story once, the way you would read it in a magazine. Then answer the question below it.\n\n\u003cstory>\n{{ENGLISH}}\n\u003c/story>\n\nDid anything change between any of the people in this story? If so, where did you first notice, and what made you notice? Answer in a few sentences and quote the words you noticed."}}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const RUNS=[1,2,3],done={};let db=null,sample=null,busy=false;
+const key=(s,c,n)=>`${s}.${c}.${n}`;
+const fill=(t,o)=>t.replace(/\{\{(\w+)\}\}/g,(_,k)=>o[k]);
+const say=t=>{$('state').textContent=t};
+$('scenes').innerHTML=D.scenes.map((s,i)=>`<section class="scene"><div><div class="num">${i+1}</div><h2></h2><button class="${i?'':'go'}" data-s="${s.id}" disabled>この場面を実行</button></div><div>${D.conds.map(c=>`<div class="row"><span>${c.label}</span>${RUNS.map(n=>`<button data-k="${key(s.id,c.id,n)}" disabled>${n}回目</button>`).join('')}</div>`).join('')}</div></section>`).join('');
+document.querySelectorAll('.scene h2').forEach((h,i)=>{h.textContent=D.scenes[i].title});
+const cell=k=>document.querySelector(`[data-k="${k}"]`);
+function paint(){
+  for(const k in done){const b=cell(k);if(b){b.classList.add('done');b.disabled=false;}}
+  document.querySelectorAll('[data-s]').forEach(b=>{const left=jobs(b.dataset.s).length;b.disabled=busy||!sample||!db||!left;b.textContent=left?(left<9?`続きを実行（残り${left}組）`:'この場面を実行'):'完了';});
+}
+const jobs=s=>RUNS.flatMap(n=>D.conds.map(c=>[s,c.id,n])).filter(j=>!done[key(...j)]);
+function show(k){const r=done[k],[s,c,n]=k.split('.');if(!r)return;$('view').hidden=false;$('vt').textContent=`${D.scenes.find(x=>x.id===s).title}・${D.conds.find(x=>x.id===c).label}・${n}回目`;$('en').textContent=r.english;$('ans').textContent=r.answer;$('view').scrollIntoView({behavior:'smooth'});}
+const MSG={not_granted:'Claudeの利用が許可されませんでした。ページを開き直すと、もう一度選べます。',rate_limited:'回数の上限に当たりました。少し時間をおいて「続きを実行」を押してください。',session_expired:'ログインが切れています。ログインし直してから開いてください。',sampling_disabled:'このアカウントではページからClaudeを使えません。'};
+async function run(s){
+  if(busy)return;busy=true;paint();
+  const list=jobs(s);let i=0;
+  try{
+    for(const [sc,c,n] of list){
+      const scene=D.scenes.find(x=>x.id===sc),cond=D.conds.find(x=>x.id===c);i++;
+      const p=fill(cond.skill?D.prompts.withSkill:D.prompts.noSkill,{STORY:scene.ja,SKILL:cond.skill||''});
+      say(`${i}/${list.length}組目：英訳しています。`);
+      const t=await sample(p,{cache:false,modelTier:'default'});
+      say(`${i}/${list.length}組目：読み手役が読んでいます。`);
+      const a=await sample(fill(D.prompts.reader,{ENGLISH:t.text}),{cache:false,modelTier:'default'});
+      const row={scene:sc,cond:c,run:n,english:t.text,answer:a.text,tierT:t.modelTierApplied||'',tierR:a.modelTierApplied||'',cut:!!(t.truncated||a.truncated),at:new Date().toISOString(),setup:D.setup};
+      await db.doc('runs/'+key(sc,c,n)).set(row);
+      done[key(sc,c,n)]=row;paint();
+    }
+    say('この場面は終わりました。番号を押すと、英訳と答えが読めます。');
+  }catch(e){say((MSG[e&&e.code]||'途中で止まりました。「続きを実行」で再開できます。')+(e&&e.code?`（${e.code}）`:''));}
+  busy=false;paint();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s)run(b.dataset.s);else if(b.dataset.k)show(b.dataset.k);});
+(async()=>{
+  const c=window.claude;
+  if(!c){say('このページは、Claudeのアプリかclaude.aiで開くと実行できます。');return;}
+  [db,sample]=await Promise.all([c.use('db'),c.use('sample')]);
+  if(!db||!sample){say('ここでは実行できません。ログインしたclaude.aiで開いてください。');return;}
+  try{const q=await db.collection('runs').limit(200).get();q.docs.forEach(d=>{done[d.id]=d.data();});}
+  catch(e){say('保存した結果を読めませんでした。開き直してください。');return;}
+  say(Object.keys(done).length?'続きから実行できます。':'準備ができました。');paint();
+})();
+window.claude?.use('room').then(async room=>{
+  const can=await room?.canSendToClaudeSession?.().catch(()=>'off');const b=$('tell');b.hidden=can!=='available';
+  const deliver='userActivation' in MessageEvent.prototype?'send':'stage';
+  b.onclick=()=>{$('note').textContent='';room.sendToClaudeSession({message:'実験おわった'},{deliver}).then(()=>{$('note').textContent='チャンネルを確かめてください。';}).catch(()=>{$('note').textContent='届いていないかもしれません。';});};
+});
+}
+</script></main></body></html>

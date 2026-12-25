@@ -1,0 +1,11 @@
+Translate the Japanese short story below into natural English for readers of English-language fiction who know no Japanese. Reply with the translation only, title included.
+
+Follow this guide. Work through its table and checks silently.
+
+<guide>
+{{SKILL}}
+</guide>
+
+<story>
+{{STORY}}
+</story>

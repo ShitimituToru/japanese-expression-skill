@@ -1,0 +1,7 @@
+Read this short story once, the way you would read it in a magazine. Then answer the question below it.
+
+<story>
+{{ENGLISH}}
+</story>
+
+Did anything change between any of the people in this story? If so, where did you first notice, and what made you notice? Answer in a few sentences and quote the words you noticed.

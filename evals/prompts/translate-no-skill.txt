@@ -1,0 +1,5 @@
+Translate the Japanese short story below into natural English for readers of English-language fiction who know no Japanese. Reply with the translation only, title included.
+
+<story>
+{{STORY}}
+</story>
